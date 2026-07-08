@@ -15,6 +15,14 @@ clients_names = [
     "Karen Page", "Leo", "Mona Lisa", "Ned", "Olivia Pope",
     "Paul", "Quinn Fabray", "Rachel", "Steve Rogers", "Tony"
 ]
+surname = []
+for client in client_names:
+    try:
+        surname.append(clients_names.split()[1])
+     except IndexError:
+         surname.append("Unknown")
+print(surname)
+
 
 # Для Live Coding 2
 departments_sales = {
