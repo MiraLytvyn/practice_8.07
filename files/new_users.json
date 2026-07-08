@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "username": "alice99",
+    "balance": 150.0,
+    "status": "Regular"
+  },
+  {
+    "id": 2,
+    "username": "bob_builder",
+    "balance": 0.0,
+    "status": "Regular"
+  },
+  {
+    "id": 3,
+    "username": "charlie_chap",
+    "balance": 4500.5,
+    "status": "VIP"
+  },
+  {
+    "id": 4,
+    "username": "diana_p",
+    "balance": 120.75,
+    "status": "Regular"
+  },
+  {
+    "id": 5,
+    "username": "eve_hacker",
+    "balance": -50.0,
+    "status": "Regular"
+  },
+  {
+    "id": 6,
+    "username": "frank_tank",
+    "balance": 800.0,
+    "status": "Regular"
+  },
+  {
+    "id": 7,
+    "username": "grace_hopper",
+    "balance": 10500.0,
+    "status": "VIP"
+  },
+  {
+    "id": 8,
+    "username": "hank_moody",
+    "balance": 5.5,
+    "status": "Regular"
+  },
+  {
+    "id": 9,
+    "username": "ivy_league",
+    "balance": 250.0,
+    "status": "Regular"
+  },
+  {
+    "id": 10,
+    "username": "jack_sparrow",
+    "balance": 0.0,
+    "status": "Regular"
+  },
+  {
+    "id": 11,
+    "username": "karen_manager",
+    "balance": 1250.0,
+    "status": "VIP"
+  },
+  {
+    "id": 12,
+    "username": "leo_messi",
+    "balance": 9999.99,
+    "status": "VIP"
+  },
+  {
+    "id": 13,
+    "username": "mona_lisa",
+    "balance": -10.0,
+    "status": "Regular"
+  },
+  {
+    "id": 14,
+    "username": "ned_stark",
+    "balance": 300.0,
+    "status": "Regular"
+  },
+  {
+    "id": 15,
+    "username": "olivia_w",
+    "balance": 5000.0,
+    "status": "VIP"
+  }
+]
