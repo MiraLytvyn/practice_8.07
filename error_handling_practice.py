@@ -73,3 +73,22 @@ complex_data = [
 ]
 
 # Ваш код для завдань нижче:
+
+for client in complex_data:
+    try:
+        client = client.split()[1]
+    except IndexError:
+        client = ("Unknown")
+    try:
+        amount = int(client["amount"])
+    except ValueError:
+        client["amount"] = 0
+print(complex_data)
+
+
+
+
+
+
+
+
